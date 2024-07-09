@@ -7,7 +7,7 @@
 * Logged-in users can create new trees, view trees in progress and completed trees, edit status of trees by 'completing' habits, and delete completed or dead trees
 
 ## 3. Friends 
-* Logged-in users can send and accept friend requests and view their friends (crud?) 
+* Logged-in users can send and accept friend requests and view their friends
 
 ## 4. Store 
 * Logged-in users can 'sell' completed trees for coins/pebbles
