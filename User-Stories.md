@@ -51,7 +51,7 @@
       * so that I can marvel at my triumphs 
 
 ### Delete Dead or Completed Trees
-* as a logged-in user, I want to be able to delete any dead of fully grown trees 
+* as a logged-in user, I want to be able to delete any dead or fully grown trees 
   * when I am on /garden 
     * I can delete (or 'sell') successfully grown trees 
       * so that I can earn coins or remove trees I don't like 
