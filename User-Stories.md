@@ -1,7 +1,7 @@
 # User Stories 
 
 ##  Users 
-* usual user stuff 
+* user stuff 
 
 ## 1. Habits 
 ### Create Habits 
