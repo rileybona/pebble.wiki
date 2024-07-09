@@ -21,7 +21,7 @@
 ### Edit Habits 
 * as a logged-in user, I want to be able to edit my habits 
   * when I'm on the /habits page: 
-    * I can click 'edit' on any habit to make permanent changes to that happen 
+    * I can click 'edit' on any habit to make permanent changes to that habit 
       * so that I can fix errors or change my goals
 
 ### Delete Habits 
